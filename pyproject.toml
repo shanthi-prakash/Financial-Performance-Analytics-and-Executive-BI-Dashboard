@@ -1,0 +1,10 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[project]
+name = "financial-performance-analytics"
+version = "1.0.0"
+description = "Financial Performance Analytics and Executive BI Dashboard portfolio project"
+requires-python = ">=3.10"

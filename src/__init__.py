@@ -1,0 +1,1 @@
+"""Financial Performance Analytics package."""

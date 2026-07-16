@@ -1,0 +1,7 @@
+department_id,department,cost_behavior,description
+1,Sales,Variable,Revenue generation
+2,Marketing,Mixed,Demand generation
+3,Operations,Mixed,Fulfillment and support
+4,Technology,Fixed,Platforms and automation
+5,Human Resources,Fixed,People operations
+6,Finance,Fixed,Planning and controls

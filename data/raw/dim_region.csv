@@ -1,0 +1,6 @@
+region_id,region,description,state_market
+1,North,Northeast and upper Midwest,NY/MA
+2,South,Southeast and Gulf markets,TX/FL/GA
+3,East,Atlantic corridor,NY/NC
+4,West,Pacific and mountain markets,CA/WA/AZ/CO
+5,Central,Plains and central markets,IL/OH

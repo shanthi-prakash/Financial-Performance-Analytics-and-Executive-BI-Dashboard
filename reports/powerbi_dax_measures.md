@@ -1,0 +1,35 @@
+# Power BI DAX Measures
+
+```DAX
+Total Revenue = SUM(fact_financial_transactions[gross_revenue])
+Net Revenue = SUM(fact_financial_transactions[net_revenue])
+Total COGS = SUM(fact_financial_transactions[cost_of_goods_sold])
+Gross Profit = SUM(fact_financial_transactions[gross_profit])
+Gross Margin % = DIVIDE([Gross Profit], [Net Revenue])
+Operating Expenses = SUM(fact_financial_transactions[operating_expense])
+Operating Profit = [Gross Profit] - [Operating Expenses]
+EBITDA = SUM(fact_financial_transactions[net_profit]) + SUM(fact_financial_transactions[interest_expense]) + SUM(fact_financial_transactions[tax_expense]) + SUM(fact_financial_transactions[depreciation])
+Net Profit = SUM(fact_financial_transactions[net_profit])
+Net Margin % = DIVIDE([Net Profit], [Net Revenue])
+Revenue Budget = SUM(fact_budget[revenue_budget])
+Revenue Budget Variance = [Net Revenue] - [Revenue Budget]
+Revenue Budget Variance % = DIVIDE([Revenue Budget Variance], [Revenue Budget])
+Expense Budget Variance = [Operating Expenses] - SUM(fact_budget[expense_budget])
+Profit Budget Variance = [Net Profit] - SUM(fact_budget[profit_budget])
+Actual versus Forecast = [Net Revenue] - SUM(fact_forecast[revenue_forecast])
+Forecast Accuracy % = 1 - DIVIDE(ABS([Actual versus Forecast]), [Net Revenue])
+MTD Revenue = TOTALMTD([Net Revenue], dim_date[date])
+QTD Revenue = TOTALQTD([Net Revenue], dim_date[date])
+YTD Revenue = TOTALYTD([Net Revenue], dim_date[date])
+Previous Year Revenue = CALCULATE([Net Revenue], SAMEPERIODLASTYEAR(dim_date[date]))
+YoY Revenue Growth % = DIVIDE([Net Revenue] - [Previous Year Revenue], [Previous Year Revenue])
+Previous Month Revenue = CALCULATE([Net Revenue], DATEADD(dim_date[date], -1, MONTH))
+MoM Revenue Growth % = DIVIDE([Net Revenue] - [Previous Month Revenue], [Previous Month Revenue])
+Rolling 3-Month Revenue = CALCULATE([Net Revenue], DATESINPERIOD(dim_date[date], MAX(dim_date[date]), -3, MONTH))
+Rolling 12-Month Revenue = CALCULATE([Net Revenue], DATESINPERIOD(dim_date[date], MAX(dim_date[date]), -12, MONTH))
+Rolling 12-Month Profit = CALCULATE([Net Profit], DATESINPERIOD(dim_date[date], MAX(dim_date[date]), -12, MONTH))
+Region Rank = RANKX(ALL(dim_region[region]), [Net Profit], , DESC)
+Product Profit Rank = RANKX(ALL(dim_product[product_name]), [Net Profit], , DESC)
+Dynamic KPI Selection = SWITCH(SELECTEDVALUE('KPI Selector'[KPI]), "Revenue", [Net Revenue], "Profit", [Net Profit], "EBITDA", [EBITDA], [Net Revenue])
+Conditional Status Indicator = SWITCH(TRUE(), [Net Margin %] >= 0.12, "Green", [Net Margin %] >= 0.07, "Amber", "Red")
+```

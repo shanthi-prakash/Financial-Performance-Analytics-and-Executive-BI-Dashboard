@@ -1,0 +1,23 @@
+# Chart Interpretations
+
+- `bottom_products_by_profit.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `budget_variance_by_department.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `correlation_matrix.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `department_expense_breakdown.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `expenses_versus_budget.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `financial_anomaly_chart.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `forecast_error_trend.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `forecast_versus_actual.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `gross_margin_by_category.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `monthly_net_profit_trend.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `monthly_revenue_trend.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `net_margin_by_region.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `profit_by_region.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `profit_contribution_pareto_chart.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `revenue_and_expense_growth_comparison.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `revenue_by_business_unit.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `revenue_by_region.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `revenue_versus_budget.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `rolling_12_month_net_profit.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `rolling_12_month_revenue.png`: Generated from cleaned data and used to support executive BI interpretation.
+- `top_products_by_profit.png`: Generated from cleaned data and used to support executive BI interpretation.

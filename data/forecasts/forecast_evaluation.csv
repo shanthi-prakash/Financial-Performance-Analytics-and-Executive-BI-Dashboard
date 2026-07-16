@@ -1,0 +1,4 @@
+metric,selected_model,mae,rmse,mape,forecast_bias
+revenue,holt_winters,84361.0826,90776.1616,1.2015,75752.21
+expense,holt_winters,9824.6963,11440.3303,1.0333,-8421.6576
+profit,holt_winters,42887.7701,48067.3355,1.5918,38584.1733
